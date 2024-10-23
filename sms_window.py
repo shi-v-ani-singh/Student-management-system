@@ -5,6 +5,8 @@ from tkinter import ttk, messagebox
 from tkcalendar import DateEntry
 import mysql.connector
 
+import utils.transport
+import utils.session
 # connecting to the database
 
 connector = mysql.connector.connect(host='localhost',user="root", passwd="",database="kryptora2")
